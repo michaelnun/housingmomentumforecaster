@@ -139,7 +139,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,2450.6,4.9,Phoenix
 2026-07-01,2439.5,4.8,Phoenix
 2026-08-01,2463.0,4.9,Phoenix
-2026-09-01,2475.2,4.2,Phoenix
+2026-09-01,2471.9,4.2,Phoenix
+2026-10-01,2501.5,,Phoenix
 2015-01-01,3301.9,4.7,Dallas
 2015-02-01,3325.2,4.4,Dallas
 2015-03-01,3330.6,4.2,Dallas
@@ -280,7 +281,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,4367.2,4.7,Dallas
 2026-07-01,4350.1,4.6,Dallas
 2026-08-01,4358.0,4.4,Dallas
-2026-09-01,4352.1,4.1,Dallas
+2026-09-01,4354.2,4.1,Dallas
+2026-10-01,4402.8,,Dallas
 2015-01-01,2966.8,4.7,Houston
 2015-02-01,2986.6,4.5,Houston
 2015-03-01,2990.7,4.4,Houston
@@ -421,7 +423,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,3522.7,5.2,Houston
 2026-07-01,3494.4,5.1,Houston
 2026-08-01,3496.7,5.0,Houston
-2026-09-01,3489.4,4.6,Houston
+2026-09-01,3493.4,4.6,Houston
+2026-10-01,3518.2,,Houston
 2015-01-01,934.9,4.0,Austin
 2015-02-01,944.9,3.7,Austin
 2015-03-01,951.4,3.4,Austin
@@ -562,7 +565,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1432.0,4.1,Austin
 2026-07-01,1420.7,4.0,Austin
 2026-08-01,1415.9,3.9,Austin
-2026-09-01,1416.6,3.7,Austin
+2026-09-01,1419.0,3.7,Austin
+2026-10-01,1432.6,,Austin
 2015-01-01,962.6,4.3,San Antonio
 2015-02-01,972.0,4.0,San Antonio
 2015-03-01,976.1,3.8,San Antonio
@@ -703,7 +707,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1197.4,4.8,San Antonio
 2026-07-01,1190.3,4.7,San Antonio
 2026-08-01,1192.7,4.5,San Antonio
-2026-09-01,1189.0,4.3,San Antonio
+2026-09-01,1190.4,4.3,San Antonio
+2026-10-01,1199.8,,San Antonio
 2015-01-01,2524.5,6.4,Atlanta
 2015-02-01,2539.3,6.1,Atlanta
 2015-03-01,2550.4,5.9,Atlanta
@@ -844,7 +849,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,3125.1,3.5,Atlanta
 2026-07-01,3103.3,3.2,Atlanta
 2026-08-01,3107.5,3.4,Atlanta
-2026-09-01,3101.9,3.5,Atlanta
+2026-09-01,3102.6,3.5,Atlanta
+2026-10-01,3123.1,,Atlanta
 2015-01-01,1221.8,6.0,Tampa
 2015-02-01,1233.9,5.5,Tampa
 2015-03-01,1241.3,5.3,Tampa
@@ -985,7 +991,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1545.3,4.7,Tampa
 2026-07-01,1542.3,4.8,Tampa
 2026-08-01,1557.4,4.7,Tampa
-2026-09-01,1557.7,4.3,Tampa
+2026-09-01,1557.4,4.3,Tampa
+2026-10-01,1567.6,,Tampa
 2015-01-01,1125.8,5.9,Orlando
 2015-02-01,1138.5,5.5,Orlando
 2015-03-01,1145.6,5.3,Orlando
@@ -1126,7 +1133,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1507.4,4.6,Orlando
 2026-07-01,1500.8,4.7,Orlando
 2026-08-01,1508.1,4.6,Orlando
-2026-09-01,1507.7,4.2,Orlando
+2026-09-01,1507.5,4.2,Orlando
+2026-10-01,1523.4,,Orlando
 2015-01-01,2470.4,5.8,Miami
 2015-02-01,2485.4,5.5,Miami
 2015-03-01,2496.7,5.6,Miami
@@ -1267,7 +1275,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,2959.5,3.9,Miami
 2026-07-01,2944.9,3.7,Miami
 2026-08-01,2962.6,3.7,Miami
-2026-09-01,2965.6,3.2,Miami
+2026-09-01,2961.1,3.2,Miami
+2026-10-01,2984.1,,Miami
 2015-01-01,629.6,6.1,Jacksonville
 2015-02-01,636.5,5.7,Jacksonville
 2015-03-01,640.9,5.5,Jacksonville
@@ -1408,7 +1417,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,800.9,4.8,Jacksonville
 2026-07-01,800.3,4.9,Jacksonville
 2026-08-01,804.4,4.8,Jacksonville
-2026-09-01,802.8,4.5,Jacksonville
+2026-09-01,801.5,4.5,Jacksonville
+2026-10-01,807.6,,Jacksonville
 2015-01-01,1090.0,5.9,Charlotte
 2015-02-01,1097.9,5.7,Charlotte
 2015-03-01,1103.6,5.5,Charlotte
@@ -1549,7 +1559,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1411.6,3.6,Charlotte
 2026-07-01,1400.6,3.7,Charlotte
 2026-08-01,1409.1,3.7,Charlotte
-2026-09-01,1407.0,3.3,Charlotte
+2026-09-01,1408.8,3.3,Charlotte
+2026-10-01,1421.3,,Charlotte
 2015-01-01,560.3,5.0,Raleigh
 2015-02-01,564.0,4.8,Raleigh
 2015-03-01,566.9,4.8,Raleigh
@@ -1690,7 +1701,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,788.1,3.1,Raleigh
 2026-07-01,784.8,3.2,Raleigh
 2026-08-01,786.8,3.1,Raleigh
-2026-09-01,783.2,2.7,Raleigh
+2026-09-01,785.1,2.7,Raleigh
+2026-10-01,789.6,,Raleigh
 2015-01-01,887.4,5.1,Nashville
 2015-02-01,892.9,4.8,Nashville
 2015-03-01,897.7,4.6,Nashville
@@ -1831,7 +1843,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1209.2,3.2,Nashville
 2026-07-01,1194.3,3.0,Nashville
 2026-08-01,1202.2,3.1,Nashville
-2026-09-01,1204.6,2.8,Nashville
+2026-09-01,1208.6,2.8,Nashville
+2026-10-01,1210.2,,Nashville
 2015-01-01,615.1,7.2,Memphis
 2015-02-01,618.5,6.7,Memphis
 2015-03-01,619.2,6.4,Memphis
@@ -1972,7 +1985,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,650.1,4.8,Memphis
 2026-07-01,649.4,4.7,Memphis
 2026-08-01,653.9,4.6,Memphis
-2026-09-01,657.4,4.1,Memphis
+2026-09-01,656.1,4.1,Memphis
+2026-10-01,653.9,,Memphis
 2015-01-01,512.4,5.9,Birmingham
 2015-02-01,515.0,5.7,Birmingham
 2015-03-01,516.7,5.3,Birmingham
@@ -2113,7 +2127,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,572.6,3.7,Birmingham
 2026-07-01,570.3,3.5,Birmingham
 2026-08-01,570.2,3.4,Birmingham
-2026-09-01,571.6,3.5,Birmingham
+2026-09-01,570.5,3.5,Birmingham
+2026-10-01,574.9,,Birmingham
 2015-01-01,481.1,7.1,New Orleans
 2015-02-01,483.9,6.4,New Orleans
 2015-03-01,484.8,6.2,New Orleans
@@ -2254,7 +2269,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,471.0,5.0,New Orleans
 2026-07-01,468.8,4.5,New Orleans
 2026-08-01,472.3,3.9,New Orleans
-2026-09-01,472.9,3.9,New Orleans
+2026-09-01,473.5,3.9,New Orleans
+2026-10-01,483.1,,New Orleans
 2015-01-01,621.5,3.8,Oklahoma City
 2015-02-01,626.5,3.8,Oklahoma City
 2015-03-01,627.7,3.6,Oklahoma City
@@ -2395,7 +2411,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,710.6,4.2,Oklahoma City
 2026-07-01,704.8,4.3,Oklahoma City
 2026-08-01,708.1,3.9,Oklahoma City
-2026-09-01,713.9,3.7,Oklahoma City
+2026-09-01,714.1,3.7,Oklahoma City
+2026-10-01,719.7,,Oklahoma City
 2015-01-01,628.3,5.2,Richmond
 2015-02-01,628.2,5.0,Richmond
 2015-03-01,631.0,4.8,Richmond
@@ -2536,7 +2553,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,731.6,3.9,Richmond
 2026-07-01,729.3,3.8,Richmond
 2026-08-01,728.0,3.6,Richmond
-2026-09-01,724.2,3.8,Richmond
+2026-09-01,724.6,3.8,Richmond
+2026-10-01,727.8,,Richmond
 2015-01-01,1357.1,4.3,Denver
 2015-02-01,1365.1,4.3,Denver
 2015-03-01,1370.6,4.1,Denver
@@ -2677,7 +2695,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1654.0,3.9,Denver
 2026-07-01,1657.6,4.1,Denver
 2026-08-01,1652.3,4.6,Denver
-2026-09-01,1645.7,4.3,Denver
+2026-09-01,1649.0,4.3,Denver
+2026-10-01,1649.3,,Denver
 2015-01-01,897.9,7.8,Las Vegas
 2015-02-01,900.2,7.4,Las Vegas
 2015-03-01,907.9,7.1,Las Vegas
@@ -2818,7 +2837,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1172.3,5.2,Las Vegas
 2026-07-01,1174.3,5.4,Las Vegas
 2026-08-01,1183.9,4.8,Las Vegas
-2026-09-01,1190.5,4.8,Las Vegas
+2026-09-01,1191.3,4.8,Las Vegas
+2026-10-01,1197.1,,Las Vegas
 2015-01-01,658.7,3.6,Salt Lake City
 2015-02-01,662.3,3.7,Salt Lake City
 2015-03-01,666.8,3.5,Salt Lake City
@@ -2959,7 +2979,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,862.5,3.6,Salt Lake City
 2026-07-01,861.4,3.5,Salt Lake City
 2026-08-01,862.1,3.7,Salt Lake City
-2026-09-01,863.4,3.2,Salt Lake City
+2026-09-01,862.3,3.2,Salt Lake City
+2026-10-01,865.7,,Salt Lake City
 2015-01-01,5710.2,7.2,Los Angeles
 2015-02-01,5753.3,6.8,Los Angeles
 2015-03-01,5777.0,6.6,Los Angeles
@@ -3100,7 +3121,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,6319.6,5.0,Los Angeles
 2026-07-01,6256.5,5.0,Los Angeles
 2026-08-01,6282.6,4.8,Los Angeles
-2026-09-01,6282.1,4.4,Los Angeles
+2026-09-01,6282.7,4.4,Los Angeles
+2026-10-01,6371.5,,Los Angeles
 2015-01-01,1352.2,5.9,San Diego
 2015-02-01,1358.5,5.6,San Diego
 2015-03-01,1365.3,5.4,San Diego
@@ -3241,7 +3263,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1584.1,4.5,San Diego
 2026-07-01,1564.6,4.7,San Diego
 2026-08-01,1568.1,4.9,San Diego
-2026-09-01,1572.5,4.7,San Diego
+2026-09-01,1573.5,4.7,San Diego
+2026-10-01,1593.0,,San Diego
 2015-01-01,2189.1,4.9,San Francisco
 2015-02-01,2202.2,4.6,San Francisco
 2015-03-01,2217.8,4.4,San Francisco
@@ -3382,7 +3405,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,2436.9,4.2,San Francisco
 2026-07-01,2423.5,4.4,San Francisco
 2026-08-01,2426.1,4.6,San Francisco
-2026-09-01,2422.5,4.4,San Francisco
+2026-09-01,2423.5,4.4,San Francisco
+2026-10-01,2452.6,,San Francisco
 2015-01-01,897.4,6.8,Sacramento
 2015-02-01,899.6,6.5,Sacramento
 2015-03-01,905.7,6.2,Sacramento
@@ -3523,7 +3547,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1112.7,4.8,Sacramento
 2026-07-01,1099.7,5.0,Sacramento
 2026-08-01,1108.0,5.2,Sacramento
-2026-09-01,1106.0,5.0,Sacramento
+2026-09-01,1105.6,5.0,Sacramento
+2026-10-01,1118.2,,Sacramento
 2015-01-01,1841.5,4.8,Seattle
 2015-02-01,1846.6,4.5,Seattle
 2015-03-01,1858.2,4.3,Seattle
@@ -3664,7 +3689,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,2150.6,5.0,Seattle
 2026-07-01,2153.9,5.0,Seattle
 2026-08-01,2144.6,4.8,Seattle
-2026-09-01,2141.5,4.9,Seattle
+2026-09-01,2142.3,4.8,Seattle
+2026-10-01,2140.5,4.9,Seattle
 2015-01-01,1087.3,5.9,Portland
 2015-02-01,1096.1,5.6,Portland
 2015-03-01,1101.3,5.5,Portland
@@ -3805,7 +3831,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1217.8,5.0,Portland
 2026-07-01,1215.0,4.9,Portland
 2026-08-01,1216.0,4.9,Portland
-2026-09-01,1222.1,4.1,Portland
+2026-09-01,1222.5,4.1,Portland
+2026-10-01,1224.8,,Portland
 2015-01-01,8877.7,6.2,New York
 2015-02-01,8927.4,6.1,New York
 2015-03-01,8993.5,5.6,New York
@@ -3946,7 +3973,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,10169.0,4.5,New York
 2026-07-01,10117.2,4.3,New York
 2026-08-01,10040.3,4.7,New York
-2026-09-01,10019.9,4.5,New York
+2026-09-01,10026.0,4.5,New York
+2026-10-01,10082.8,,New York
 2015-01-01,2525.0,5.0,Boston
 2015-02-01,2517.6,4.8,Boston
 2015-03-01,2542.1,4.5,Boston
@@ -4087,7 +4115,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,2782.1,3.9,Boston
 2026-07-01,2771.8,4.3,Boston
 2026-08-01,2747.8,4.1,Boston
-2026-09-01,2733.8,3.9,Boston
+2026-09-01,2733.0,3.9,Boston
+2026-10-01,2754.8,,Boston
 2015-01-01,2752.3,6.2,Philadelphia
 2015-02-01,2765.3,6.0,Philadelphia
 2015-03-01,2779.9,5.7,Philadelphia
@@ -4228,7 +4257,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,3162.1,4.1,Philadelphia
 2026-07-01,3134.2,4.2,Philadelphia
 2026-08-01,3133.2,4.4,Philadelphia
-2026-09-01,3146.8,3.6,Philadelphia
+2026-09-01,3148.9,3.6,Philadelphia
+2026-10-01,3163.5,,Philadelphia
 2015-01-01,3061.3,4.9,Washington DC
 2015-02-01,3073.4,4.7,Washington DC
 2015-03-01,3080.5,4.5,Washington DC
@@ -4369,7 +4399,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,3330.3,4.1,Washington DC
 2026-07-01,3326.9,4.0,Washington DC
 2026-08-01,3297.4,3.8,Washington DC
-2026-09-01,3292.0,3.7,Washington DC
+2026-09-01,3294.4,3.7,Washington DC
+2026-10-01,3309.4,,Washington DC
 2015-01-01,1334.0,5.9,Baltimore
 2015-02-01,1340.6,5.7,Baltimore
 2015-03-01,1348.8,5.5,Baltimore
@@ -4510,7 +4541,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1455.6,4.0,Baltimore
 2026-07-01,1449.9,4.2,Baltimore
 2026-08-01,1441.7,3.9,Baltimore
-2026-09-01,1441.4,3.5,Baltimore
+2026-09-01,1442.4,3.5,Baltimore
+2026-10-01,1446.5,,Baltimore
 2015-01-01,1169.2,6.2,Pittsburgh
 2015-02-01,1168.5,6.0,Pittsburgh
 2015-03-01,1174.5,5.8,Pittsburgh
@@ -4651,7 +4683,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1211.7,3.8,Pittsburgh
 2026-07-01,1206.8,3.7,Pittsburgh
 2026-08-01,1203.8,3.9,Pittsburgh
-2026-09-01,1203.5,3.0,Pittsburgh
+2026-09-01,1202.6,3.0,Pittsburgh
+2026-10-01,1209.3,,Pittsburgh
 2015-01-01,539.1,6.6,Buffalo
 2015-02-01,542.3,6.5,Buffalo
 2015-03-01,544.1,6.1,Buffalo
@@ -4792,7 +4825,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,567.7,4.1,Buffalo
 2026-07-01,559.1,4.4,Buffalo
 2026-08-01,557.0,4.5,Buffalo
-2026-09-01,560.1,4.2,Buffalo
+2026-09-01,560.8,4.2,Buffalo
+2026-10-01,563.0,,Buffalo
 2015-01-01,4391.0,7.0,Chicago
 2015-02-01,4404.9,6.7,Chicago
 2015-03-01,4434.0,6.3,Chicago
@@ -4933,7 +4967,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,4813.0,5.3,Chicago
 2026-07-01,4809.7,4.9,Chicago
 2026-08-01,4779.2,5.2,Chicago
-2026-09-01,4768.5,4.4,Chicago
+2026-09-01,4775.2,4.4,Chicago
+2026-10-01,4814.0,,Chicago
 2015-01-01,1897.0,7.1,Detroit
 2015-02-01,1899.9,6.4,Detroit
 2015-03-01,1907.8,6.2,Detroit
@@ -5074,7 +5109,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,2066.1,5.4,Detroit
 2026-07-01,2041.2,6.0,Detroit
 2026-08-01,2043.2,5.7,Detroit
-2026-09-01,2038.4,5.6,Detroit
+2026-09-01,2040.1,5.6,Detroit
+2026-10-01,2051.6,5.1,Detroit
 2015-01-01,1828.9,4.1,Minneapolis
 2015-02-01,1834.8,4.0,Minneapolis
 2015-03-01,1838.7,4.0,Minneapolis
@@ -5215,7 +5251,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,2046.1,4.4,Minneapolis
 2026-07-01,2030.8,4.5,Minneapolis
 2026-08-01,2030.4,4.7,Minneapolis
-2026-09-01,2025.5,4.5,Minneapolis
+2026-09-01,2026.2,4.5,Minneapolis
+2026-10-01,2041.8,,Minneapolis
 2015-01-01,1322.3,5.9,St. Louis
 2015-02-01,1327.1,5.8,St. Louis
 2015-03-01,1333.6,5.7,St. Louis
@@ -5356,7 +5393,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1447.3,3.8,St. Louis
 2026-07-01,1433.2,3.8,St. Louis
 2026-08-01,1428.1,3.9,St. Louis
-2026-09-01,1435.7,3.4,St. Louis
+2026-09-01,1437.3,3.4,St. Louis
+2026-10-01,1451.1,,St. Louis
 2015-01-01,1018.1,6.0,Kansas City
 2015-02-01,1025.0,5.9,Kansas City
 2015-03-01,1032.9,5.3,Kansas City
@@ -5497,7 +5535,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1183.9,3.7,Kansas City
 2026-07-01,1178.4,3.8,Kansas City
 2026-08-01,1178.0,3.9,Kansas City
-2026-09-01,1175.3,3.4,Kansas City
+2026-09-01,1176.0,3.4,Kansas City
+2026-10-01,1189.2,,Kansas City
 2015-01-01,832.5,5.4,Milwaukee
 2015-02-01,837.9,5.5,Milwaukee
 2015-03-01,841.2,5.3,Milwaukee
@@ -5638,7 +5677,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,863.4,3.8,Milwaukee
 2026-07-01,861.2,3.8,Milwaukee
 2026-08-01,863.5,3.8,Milwaukee
-2026-09-01,857.5,3.2,Milwaukee
+2026-09-01,856.9,3.2,Milwaukee
+2026-10-01,861.1,,Milwaukee
 2015-01-01,1015.3,5.1,Columbus
 2015-02-01,1017.0,4.6,Columbus
 2015-03-01,1019.8,4.4,Columbus
@@ -5779,7 +5819,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1199.8,3.3,Columbus
 2026-07-01,1197.9,3.2,Columbus
 2026-08-01,1201.3,3.3,Columbus
-2026-09-01,1195.7,3.3,Columbus
+2026-09-01,1199.5,3.3,Columbus
+2026-10-01,1203.8,,Columbus
 2015-01-01,1033.2,5.5,Cincinnati
 2015-02-01,1035.3,5.1,Cincinnati
 2015-03-01,1044.7,4.8,Cincinnati
@@ -5920,7 +5961,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1182.8,3.9,Cincinnati
 2026-07-01,1179.4,3.7,Cincinnati
 2026-08-01,1181.6,3.6,Cincinnati
-2026-09-01,1178.2,3.6,Cincinnati
+2026-09-01,1178.1,3.6,Cincinnati
+2026-10-01,1179.3,,Cincinnati
 2015-01-01,979.0,5.7,Indianapolis
 2015-02-01,982.2,5.4,Indianapolis
 2015-03-01,991.8,5.1,Indianapolis
@@ -6061,7 +6103,8 @@ date,jobs,metro_unemp,metro
 2026-06-01,1166.1,3.4,Indianapolis
 2026-07-01,1167.7,3.3,Indianapolis
 2026-08-01,1180.8,3.3,Indianapolis
-2026-09-01,1175.3,3.4,Indianapolis
+2026-09-01,1179.2,3.4,Indianapolis
+2026-10-01,1188.3,,Indianapolis
 2015-01-01,637.0,5.3,Louisville
 2015-02-01,636.8,5.1,Louisville
 2015-03-01,641.1,5.1,Louisville
@@ -6203,3 +6246,4 @@ date,jobs,metro_unemp,metro
 2026-07-01,711.1,4.8,Louisville
 2026-08-01,712.4,4.1,Louisville
 2026-09-01,711.8,4.4,Louisville
+2026-10-01,714.4,,Louisville
