@@ -8,40 +8,40 @@
   "rule_file": "docs/preregistration_nowcast.md",
   "all_metros": {
     "check": "All metros",
-    "months": 74,
-    "gain": -0.0038,
-    "better_share": 0.405,
-    "p": 0.9394,
+    "months": 76,
+    "gain": -0.0036,
+    "better_share": 0.408,
+    "p": 0.9348,
     "test": "Early read: search one month ahead",
     "version": "Main values",
     "share_significant": null
   },
   "new_metros": {
     "check": "New metros (untouched test)",
-    "months": 74,
-    "gain": -0.0044,
-    "better_share": 0.405,
-    "p": 0.8389,
+    "months": 76,
+    "gain": -0.0041,
+    "better_share": 0.434,
+    "p": 0.8222,
     "test": "Early read: search one month ahead",
     "version": "Main values",
     "share_significant": null
   },
   "raw_values": {
     "check": "All metros",
-    "months": 74,
-    "gain": -0.0171,
-    "better_share": 0.365,
-    "p": 0.997,
+    "months": 76,
+    "gain": -0.0133,
+    "better_share": 0.395,
+    "p": 0.9882,
     "test": "Early read: search one month ahead",
     "version": "Raw values",
     "share_significant": null
   },
   "waiting_for_zillow": {
-    "waiting_gain": 0.0828,
-    "early_read_gain": -0.0038,
-    "share_recovered": -0.046
+    "waiting_gain": 0.0835,
+    "early_read_gain": -0.0036,
+    "share_recovered": -0.043
   },
-  "months_tested": 74,
+  "months_tested": 76,
   "first_month": "May 2020",
-  "last_month": "Jun 2026"
+  "last_month": "Aug 2026"
 }

@@ -9,41 +9,41 @@
     "passed": false,
     "rules": {
       "Main values, all metros: better with p < 0.05": false,
-      "Main values, 23 new metros: better (above zero)": false,
-      "Raw values, all metros: better (above zero)": true
+      "Main values, 23 new metros: better (above zero)": true,
+      "Raw values, all metros: better (above zero)": false
     },
     "all_metros": {
       "check": "All metros",
-      "months": 74,
-      "gain": -0.0007,
-      "better_share": 0.432,
-      "p": 0.7675,
+      "months": 76,
+      "gain": 0.0001,
+      "better_share": 0.487,
+      "p": 0.4668,
       "test": "3-month score",
       "version": "Main values",
       "share_significant": null
     },
     "new_metros": {
       "check": "New metros (untouched test)",
-      "months": 74,
-      "gain": -0.001,
-      "better_share": 0.365,
-      "p": 0.7052,
+      "months": 76,
+      "gain": 0.001,
+      "better_share": 0.355,
+      "p": 0.3198,
       "test": "3-month score",
       "version": "Main values",
       "share_significant": null
     },
     "raw_values": {
       "check": "All metros",
-      "months": 74,
-      "gain": 0.001,
-      "better_share": 0.419,
-      "p": 0.3776,
+      "months": 76,
+      "gain": -0.0,
+      "better_share": 0.368,
+      "p": 0.5035,
       "test": "3-month score",
       "version": "Raw values",
       "share_significant": null
     },
     "first_month": "May 2020",
-    "last_month": "Jun 2026"
+    "last_month": "Aug 2026"
   },
   "12m": {
     "passed": false,
@@ -54,36 +54,36 @@
     },
     "all_metros": {
       "check": "All metros",
-      "months": 56,
-      "gain": -0.0133,
-      "better_share": 0.25,
-      "p": 0.9978,
+      "months": 58,
+      "gain": -0.0125,
+      "better_share": 0.293,
+      "p": 0.9944,
       "test": "12-month outlook",
       "version": "Main values",
       "share_significant": null
     },
     "new_metros": {
       "check": "New metros (untouched test)",
-      "months": 56,
-      "gain": -0.0178,
-      "better_share": 0.357,
-      "p": 0.9856,
+      "months": 58,
+      "gain": -0.0136,
+      "better_share": 0.448,
+      "p": 0.9678,
       "test": "12-month outlook",
       "version": "Main values",
       "share_significant": null
     },
     "raw_values": {
       "check": "All metros",
-      "months": 56,
-      "gain": -0.0132,
-      "better_share": 0.357,
-      "p": 0.9974,
+      "months": 58,
+      "gain": -0.0125,
+      "better_share": 0.328,
+      "p": 0.9949,
       "test": "12-month outlook",
       "version": "Raw values",
       "share_significant": null
     },
     "first_month": "Feb 2021",
-    "last_month": "Sep 2025"
+    "last_month": "Nov 2025"
   },
   "enough_history": true
 }

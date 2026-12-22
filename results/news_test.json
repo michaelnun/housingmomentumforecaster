@@ -1,7 +1,7 @@
 {
   "rule_file": "docs/preregistration_news.md",
   "source": "GDELT",
-  "metros_with_news": 16,
+  "metros_with_news": 15,
   "complete": false,
   "download_problems": [
     "Atlanta",
@@ -10,6 +10,7 @@
     "Chicago",
     "Cincinnati",
     "Columbus",
+    "Dallas",
     "Denver",
     "Detroit",
     "Indianapolis",
@@ -47,7 +48,7 @@
       "months": 73,
       "gain": -0.0016,
       "better_share": 0.397,
-      "p": 0.6435,
+      "p": 0.6422,
       "test": "3-month score",
       "version": "Main values",
       "share_significant": null
@@ -56,15 +57,15 @@
     "raw_values": {
       "check": "All metros",
       "months": 73,
-      "gain": -0.0234,
-      "better_share": 0.356,
-      "p": 0.9968,
+      "gain": -0.006,
+      "better_share": 0.384,
+      "p": 0.7992,
       "test": "3-month score",
       "version": "Raw values",
       "share_significant": null
     },
-    "first_month": "Jun 2020",
-    "last_month": "Jun 2026"
+    "first_month": "Aug 2020",
+    "last_month": "Aug 2026"
   },
   "12m": {
     "passed": false,
@@ -76,9 +77,9 @@
     "all_metros": {
       "check": "All metros",
       "months": 55,
-      "gain": -0.0098,
-      "better_share": 0.364,
-      "p": 0.72,
+      "gain": -0.0569,
+      "better_share": 0.382,
+      "p": 0.882,
       "test": "12-month outlook",
       "version": "Main values",
       "share_significant": null
@@ -87,14 +88,14 @@
     "raw_values": {
       "check": "All metros",
       "months": 55,
-      "gain": -0.0072,
-      "better_share": 0.382,
-      "p": 0.6283,
+      "gain": -0.0503,
+      "better_share": 0.473,
+      "p": 0.8505,
       "test": "12-month outlook",
       "version": "Raw values",
       "share_significant": null
     },
-    "first_month": "Mar 2021",
-    "last_month": "Sep 2025"
+    "first_month": "May 2021",
+    "last_month": "Nov 2025"
   }
 }

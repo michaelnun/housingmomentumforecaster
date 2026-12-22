@@ -11,6 +11,7 @@ Baltimore,2024-07-01,down,1
 Baltimore,2024-10-01,up,1
 Baltimore,2025-11-01,down,2
 Baltimore,2026-03-01,up,1
+Baltimore,2026-08-01,down,2
 Birmingham,2020-11-01,down,-1
 Birmingham,2021-11-01,up,0
 Birmingham,2022-02-01,down,2
@@ -27,7 +28,7 @@ Charlotte,2023-08-01,up,3
 Charlotte,2024-06-01,down,2
 Chicago,2022-10-01,up,2
 Cincinnati,2021-03-01,down,-1
-Cincinnati,2022-08-01,up,2
+Cincinnati,2022-08-01,up,3
 Cleveland,2020-08-01,up,2
 Cleveland,2021-03-01,down,2
 Columbus,2021-05-01,down,-1
@@ -39,7 +40,7 @@ Denver,2021-09-01,down,-1
 Denver,2021-12-01,up,12
 Denver,2022-07-01,down,2
 Detroit,2021-01-01,up,3
-Detroit,2021-06-01,down,2
+Detroit,2021-06-01,down,1
 Detroit,2022-11-01,up,1
 Houston,2021-08-01,up,2
 Houston,2023-02-01,down,2
@@ -53,9 +54,9 @@ Jacksonville,2023-02-01,down,4
 Jacksonville,2026-03-01,up,2
 Jacksonville,2026-06-01,down,1
 Kansas City,2022-09-01,up,1
-Kansas City,2024-05-01,down,0
+Kansas City,2024-05-01,down,1
 Kansas City,2024-08-01,up,2
-Las Vegas,2021-05-01,up,0
+Las Vegas,2021-05-01,up,1
 Las Vegas,2022-10-01,down,2
 Las Vegas,2023-09-01,up,2
 Las Vegas,2025-06-01,down,3
@@ -67,6 +68,7 @@ Los Angeles,2024-02-01,down,1
 Los Angeles,2024-06-01,up,2
 Los Angeles,2025-02-01,down,3
 Los Angeles,2025-10-01,up,1
+Los Angeles,2026-09-01,up,2
 Louisville,2021-01-01,down,2
 Louisville,2022-09-01,up,2
 Louisville,2023-09-01,down,2
@@ -74,7 +76,7 @@ Louisville,2023-12-01,up,2
 Louisville,2024-03-01,down,1
 Louisville,2024-06-01,up,2
 Memphis,2021-02-01,down,-1
-Memphis,2021-08-01,up,12
+Memphis,2021-08-01,up,3
 Memphis,2022-03-01,down,2
 Memphis,2022-07-01,up,3
 Memphis,2023-02-01,down,3
@@ -91,11 +93,12 @@ Minneapolis,2022-12-01,up,2
 Minneapolis,2023-06-01,down,-1
 Minneapolis,2024-10-01,up,2
 Minneapolis,2026-05-01,down,0
-Nashville,2021-06-01,up,4
+Nashville,2021-06-01,up,5
 Nashville,2022-11-01,down,3
 Nashville,2025-02-01,up,1
 Nashville,2025-08-01,down,2
 New Orleans,2025-05-01,up,1
+New Orleans,2026-08-01,down,3
 New York,2022-08-01,up,2
 Oklahoma City,2021-11-01,up,-1
 Oklahoma City,2022-03-01,down,1
@@ -113,15 +116,15 @@ Philadelphia,2020-12-01,up,1
 Philadelphia,2021-04-01,down,2
 Philadelphia,2022-09-01,up,0
 Phoenix,2022-09-01,down,2
-Phoenix,2023-08-01,up,0
+Phoenix,2023-08-01,up,1
 Phoenix,2024-03-01,down,2
-Pittsburgh,2021-02-01,down,3
+Pittsburgh,2021-02-01,down,2
 Pittsburgh,2022-11-01,up,1
 Pittsburgh,2024-09-01,down,1
 Pittsburgh,2025-01-01,up,2
 Pittsburgh,2025-11-01,down,2
 Portland,2020-10-01,up,2
-Portland,2021-06-01,down,0
+Portland,2021-06-01,down,1
 Portland,2024-10-01,up,3
 Portland,2025-03-01,down,2
 Portland,2025-11-01,up,1
@@ -134,11 +137,13 @@ Richmond,2022-07-01,up,2
 Sacramento,2020-11-01,up,3
 Sacramento,2023-08-01,up,2
 Sacramento,2023-12-01,down,-1
-Sacramento,2024-05-01,up,6
+Sacramento,2024-05-01,up,2
 Sacramento,2024-08-01,down,2
+Sacramento,2026-09-01,up,4
 Salt Lake City,2022-07-01,down,1
-Salt Lake City,2024-10-01,up,5
+Salt Lake City,2024-10-01,up,4
 Salt Lake City,2026-03-01,down,1
+Salt Lake City,2026-09-01,up,3
 San Antonio,2020-10-01,down,2
 San Antonio,2021-07-01,up,4
 San Antonio,2023-03-01,down,1
@@ -158,7 +163,7 @@ San Francisco,2024-09-01,down,3
 San Francisco,2025-12-01,up,3
 Seattle,2021-08-01,down,0
 Seattle,2022-01-01,up,4
-Seattle,2022-07-01,down,1
+Seattle,2022-07-01,down,2
 Seattle,2023-08-01,up,1
 Seattle,2025-04-01,down,1
 Seattle,2025-10-01,up,2

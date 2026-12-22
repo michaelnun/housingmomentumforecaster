@@ -1,24 +1,24 @@
 metro,status,stories_per_month,first_month,usable
-Phoenix,ok,60.6,2017-01,True
-Dallas,ok,65.1,2017-01,True
-Houston,ok,47.4,2017-01,True
-Austin,ok,60.4,2017-01,True
-San Antonio,ok,18.5,2017-01,True
-Atlanta,ok,68.8,2017-01,True
-Tampa,ok,33.1,2017-01,True
-Orlando,ok,26.9,2017-01,True
-Miami,ok,72.3,2017-01,True
-Jacksonville,ok,14.7,2017-01,True
-Charlotte,ok,29.3,2017-01,True
-Raleigh,ok,14.2,2017-01,True
+Phoenix,ok,60.1,2017-01,True
+Dallas,ok,64.7,2017-01,True
+Houston,ok,47.1,2017-01,True
+Austin,ok,60.2,2017-01,True
+San Antonio,ok,18.4,2017-01,True
+Atlanta,ok,68.3,2017-01,True
+Tampa,ok,32.9,2017-01,True
+Orlando,ok,26.8,2017-01,True
+Miami,ok,72.1,2017-01,True
+Jacksonville,ok,14.6,2017-01,True
+Charlotte,ok,29.1,2017-01,True
+Raleigh,ok,14.1,2017-01,True
 Nashville,ok,20.9,2017-01,True
 Memphis,ok,10.2,2017-01,True
-Birmingham,ok,6.9,2017-01,True
-New Orleans,ok,13.9,2017-01,True
+Birmingham,ok,6.8,2017-01,True
+New Orleans,ok,13.8,2017-01,True
 Oklahoma City,ok,7.3,2017-01,True
 Richmond,ok,8.7,2017-01,True
-Denver,ok,55.7,2017-01,True
-Las Vegas,ok,44.2,2017-01,True
+Denver,ok,55.5,2017-01,True
+Las Vegas,ok,44.0,2017-01,True
 Salt Lake City,ok,10.5,2017-01,True
 Los Angeles,ok,149.2,2017-01,True
 San Diego,ok,61.6,2017-01,True

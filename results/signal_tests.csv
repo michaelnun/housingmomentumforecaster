@@ -1,31 +1,31 @@
 signal,horizon_months,months_tested,first_month,housing_only,with_signal,gain,p_value,helps
-Nationwide search interest,3,74,May 2020,0.876,0.875,-0.001,0.377,False
-Nationwide search interest,6,68,Aug 2020,0.768,0.771,0.002,0.104,False
-Nationwide search interest,12,56,Feb 2021,0.603,0.625,0.022,0.014,True
-Local buyer search,3,74,May 2020,0.876,0.876,-0.001,0.829,False
-Local buyer search,6,68,Aug 2020,0.768,0.766,-0.002,0.956,False
-Local buyer search,12,56,Feb 2021,0.603,0.608,0.005,0.888,False
-Home Depot / Lowe's searches,3,74,May 2020,0.876,0.875,-0.001,0.941,False
-Home Depot / Lowe's searches,6,68,Aug 2020,0.768,0.765,-0.004,0.96,False
-Home Depot / Lowe's searches,12,56,Feb 2021,0.603,0.597,-0.007,0.61,False
-Home-improvement store sales (Census),3,72,Jul 2020,0.879,0.879,-0.001,0.783,False
-Home-improvement store sales (Census),6,66,Oct 2020,0.768,0.765,-0.002,0.355,False
-Home-improvement store sales (Census),12,54,Apr 2021,0.602,0.599,-0.003,0.616,False
-Metro jobs and unemployment (BLS),3,74,May 2020,0.875,0.873,-0.002,0.642,False
-Metro jobs and unemployment (BLS),6,68,Aug 2020,0.766,0.758,-0.008,0.74,False
-Metro jobs and unemployment (BLS),12,56,Feb 2021,0.601,0.563,-0.037,0.961,False
-Realtor.com listing page views,3,74,May 2020,0.875,0.878,0.002,0.058,False
-Realtor.com listing page views,6,68,Aug 2020,0.767,0.778,0.012,0.004,True
-Realtor.com listing page views,12,56,Feb 2021,0.602,0.628,0.025,0.077,False
-"Nationwide ""moving to [city]"" searches",3,74,May 2020,0.876,0.876,-0.0,0.834,False
-"Nationwide ""moving to [city]"" searches",6,68,Aug 2020,0.767,0.768,0.001,0.486,False
-"Nationwide ""moving to [city]"" searches",12,56,Feb 2021,0.599,0.597,-0.002,0.011,False
-Local seller searches,3,74,May 2020,0.876,0.876,-0.001,0.962,False
-Local seller searches,6,68,Aug 2020,0.768,0.767,-0.002,0.845,False
-Local seller searches,12,56,Feb 2021,0.603,0.602,-0.002,0.984,False
-Zillow rent growth,3,74,May 2020,0.876,0.875,-0.001,0.762,False
-Zillow rent growth,6,68,Aug 2020,0.768,0.769,0.0,0.528,False
-Zillow rent growth,12,56,Feb 2021,0.603,0.63,0.027,0.033,True
-News coverage and tone (GDELT),3,73,Jun 2020,0.87,0.867,-0.003,0.199,False
-News coverage and tone (GDELT),6,67,Sep 2020,0.778,0.764,-0.014,0.079,False
-News coverage and tone (GDELT),12,55,Mar 2021,0.636,0.611,-0.025,0.052,False
+Nationwide search interest,3,76,May 2020,0.876,0.873,-0.003,0.464,False
+Nationwide search interest,6,70,Aug 2020,0.769,0.772,0.002,0.119,False
+Nationwide search interest,12,58,Feb 2021,0.613,0.632,0.019,0.016,True
+Local buyer search,3,76,May 2020,0.876,0.874,-0.002,0.987,False
+Local buyer search,6,70,Aug 2020,0.769,0.763,-0.006,0.999,False
+Local buyer search,12,58,Feb 2021,0.613,0.613,0.001,0.93,False
+Home Depot / Lowe's searches,3,76,May 2020,0.876,0.876,-0.0,0.948,False
+Home Depot / Lowe's searches,6,70,Aug 2020,0.769,0.767,-0.003,0.881,False
+Home Depot / Lowe's searches,12,58,Feb 2021,0.613,0.605,-0.007,0.518,False
+Home-improvement store sales (Census),3,74,Jul 2020,0.879,0.879,-0.001,0.842,False
+Home-improvement store sales (Census),6,68,Oct 2020,0.769,0.765,-0.005,0.575,False
+Home-improvement store sales (Census),12,56,Apr 2021,0.611,0.606,-0.005,0.725,False
+Metro jobs and unemployment (BLS),3,76,May 2020,0.875,0.873,-0.002,0.62,False
+Metro jobs and unemployment (BLS),6,70,Aug 2020,0.767,0.759,-0.008,0.731,False
+Metro jobs and unemployment (BLS),12,58,Feb 2021,0.61,0.574,-0.036,0.959,False
+Realtor.com listing page views,3,76,May 2020,0.874,0.876,0.003,0.05,False
+Realtor.com listing page views,6,70,Aug 2020,0.758,0.772,0.014,0.005,True
+Realtor.com listing page views,12,58,Feb 2021,0.556,0.592,0.036,0.116,False
+"Nationwide ""moving to [city]"" searches",3,76,May 2020,0.876,0.876,-0.0,0.832,False
+"Nationwide ""moving to [city]"" searches",6,70,Aug 2020,0.768,0.77,0.002,0.449,False
+"Nationwide ""moving to [city]"" searches",12,58,Feb 2021,0.608,0.606,-0.002,0.011,False
+Local seller searches,3,76,May 2020,0.876,0.876,-0.001,0.959,False
+Local seller searches,6,70,Aug 2020,0.769,0.768,-0.002,0.864,False
+Local seller searches,12,58,Feb 2021,0.613,0.61,-0.002,0.981,False
+Zillow rent growth,3,76,May 2020,0.876,0.875,-0.001,0.755,False
+Zillow rent growth,6,70,Aug 2020,0.769,0.772,0.002,0.514,False
+Zillow rent growth,12,58,Feb 2021,0.613,0.64,0.027,0.032,True
+News coverage and tone (GDELT),3,74,Jul 2020,0.868,0.86,-0.007,0.175,False
+News coverage and tone (GDELT),6,68,Oct 2020,0.773,0.753,-0.02,0.068,False
+News coverage and tone (GDELT),12,56,Apr 2021,0.632,0.609,-0.023,0.061,False
